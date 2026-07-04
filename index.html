@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 
@@ -14,58 +15,84 @@
 
 <body>
 
-    <!-- ================= HEADER ================= -->
+    <!-- =========================
+            HEADER
+    ========================== -->
 
     <header class="header">
 
         <h1>💍 Indian Wedding Card Maker</h1>
 
-        <p>Create beautiful wedding invitations in minutes.</p>
+        <p>
+            Design elegant wedding invitations in minutes.
+        </p>
 
     </header>
 
-    <!-- ================= HERO ================= -->
+    <!-- =========================
+            HERO SECTION
+    ========================== -->
 
     <section class="hero">
 
-        <h2>Design Your Dream Wedding Card</h2>
+        <h2>Create Beautiful Wedding Invitations</h2>
 
         <p>
-            Choose a beautiful template, personalize it,
-            and download your invitation in seconds.
+
+            Choose your favorite design,
+            personalize every detail,
+            preview instantly,
+            and download your invitation.
+
         </p>
 
     </section>
 
-    <!-- ================= TEMPLATE SECTION ================= -->
+    <!-- =========================
+            TEMPLATE SECTION
+    ========================== -->
 
     <section class="templates">
 
-        <h2>Choose Your Template</h2>
+        <h2>Select a Template</h2>
 
         <div class="template-grid">
 
-            <div class="template-card active" data-template="floral">
+            <div class="template-card active"
+                data-template="floral">
+
                 🌸 Floral
+
             </div>
 
-            <div class="template-card" data-template="royal">
+            <div class="template-card"
+                data-template="royal">
+
                 👑 Royal
+
             </div>
 
-            <div class="template-card" data-template="luxury">
+            <div class="template-card"
+                data-template="luxury">
+
                 ✨ Luxury
+
             </div>
 
-            <div class="template-card" data-template="minimal">
+            <div class="template-card"
+                data-template="minimal">
+
                 🤍 Minimal
+
             </div>
 
         </div>
 
     </section>
 
-    <!-- ================= MAIN EDITOR ================= -->
+    <!-- =========================
+            MAIN SECTION
+    ========================== -->
 
     <main class="editor">
 
@@ -78,36 +105,37 @@
             <input
                 type="text"
                 id="bride"
-                placeholder="Bride Name"
-            >
+                placeholder="Bride Name">
 
             <input
                 type="text"
                 id="groom"
-                placeholder="Groom Name"
-            >
+                placeholder="Groom Name">
 
             <input
                 type="date"
-                id="date"
-            >
+                id="date">
 
             <input
                 type="time"
-                id="time"
-            >
+                id="time">
 
             <input
                 type="text"
                 id="venue"
-                placeholder="Wedding Venue"
-            >
+                placeholder="Wedding Venue">
 
             <textarea
                 id="message"
                 rows="5"
-                placeholder="Invitation Message"
-            ></textarea>
+                placeholder="Invitation Message"></textarea>
+
+            <button
+                id="downloadBtn">
+
+                Download Invitation
+
+            </button>
 
         </section>
 
@@ -115,18 +143,28 @@
 
         <section class="preview-panel">
 
-            <div class="invitation-card" id="invitationCard">
+            <div
+                class="invitation-card floral"
+                id="invitationCard">
 
-                <h4>💍 Wedding Invitation 💍</h4>
+                <h4>
+
+                    💍 Wedding Invitation 💍
+
+                </h4>
 
                 <p class="family-text">
+
                     Together with our families
+
                 </p>
 
                 <h1>
 
                     <span id="previewBride">
+
                         Bride
+
                     </span>
 
                     <br>
@@ -136,14 +174,18 @@
                     <br>
 
                     <span id="previewGroom">
+
                         Groom
+
                     </span>
 
                 </h1>
 
                 <p id="previewMessage">
+
                     Request the pleasure of your gracious presence
                     at our wedding ceremony.
+
                 </p>
 
                 <div class="details">
@@ -152,7 +194,9 @@
 
                         📅
                         <span id="previewDate">
+
                             Wedding Date
+
                         </span>
 
                     </p>
@@ -161,7 +205,9 @@
 
                         🕒
                         <span id="previewTime">
+
                             Wedding Time
+
                         </span>
 
                     </p>
@@ -170,7 +216,9 @@
 
                         📍
                         <span id="previewVenue">
+
                             Wedding Venue
+
                         </span>
 
                     </p>

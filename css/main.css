@@ -1,13 +1,18 @@
-```css
-/* ==========================================
-   Google Font
-========================================== */
+/* =====================================================
+   INDIAN WEDDING CARD MAKER
+   Version 2.0
+   Author: Siddharth
+===================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+/* ===========================
+   GOOGLE FONT
+=========================== */
 
-/* ==========================================
-   Reset
-========================================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===========================
+   RESET
+=========================== */
 
 *{
     margin:0;
@@ -19,25 +24,27 @@ body{
 
     font-family:'Poppins',sans-serif;
 
-    background:#f8f5f2;
+    background:#f4f1ea;
 
     color:#333;
 
 }
 
-/* ==========================================
-   Header
-========================================== */
+/* ===========================
+   HEADER
+=========================== */
 
 .header{
 
-    background:#8B0000;
+    background:linear-gradient(135deg,#7b001c,#b22222);
 
-    color:white;
+    color:#fff;
 
     text-align:center;
 
-    padding:30px;
+    padding:35px 20px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.2);
 
 }
 
@@ -47,59 +54,71 @@ body{
 
     margin-bottom:10px;
 
+    font-weight:700;
+
 }
 
 .header p{
 
     font-size:18px;
 
+    opacity:.95;
+
 }
 
-/* ==========================================
-   Hero
-========================================== */
+/* ===========================
+   HERO
+=========================== */
 
 .hero{
 
-    text-align:center;
+    width:90%;
 
-    padding:60px 20px;
+    max-width:1100px;
+
+    margin:60px auto;
+
+    text-align:center;
 
 }
 
 .hero h2{
 
+    font-size:46px;
+
     color:#8B0000;
 
-    font-size:48px;
-
-    margin-bottom:15px;
+    margin-bottom:20px;
 
 }
 
 .hero p{
 
-    font-size:20px;
-
     max-width:800px;
 
     margin:auto;
 
-    line-height:1.7;
+    font-size:20px;
+
+    line-height:1.8;
+
+    color:#555;
 
 }
 
-/* ==========================================
-   Templates
-========================================== */
+/* ===========================
+   TEMPLATE SECTION
+=========================== */
 
 .templates{
 
     width:90%;
 
-    max-width:1000px;
+    max-width:1200px;
 
-    margin:0 auto 50px;
+    margin:auto;
+
+    margin-bottom:60px;
 
 }
 
@@ -119,33 +138,35 @@ body{
 
     grid-template-columns:repeat(4,1fr);
 
-    gap:20px;
+    gap:25px;
 
 }
 
 .template-card{
 
-    background:white;
+    background:#fff;
 
-    padding:25px;
+    padding:22px;
 
-    text-align:center;
-
-    border-radius:12px;
+    border-radius:15px;
 
     cursor:pointer;
 
+    text-align:center;
+
     font-size:20px;
 
-    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    font-weight:600;
 
-    transition:.3s;
+    transition:.35s;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
 
 }
 
 .template-card:hover{
 
-    transform:translateY(-6px);
+    transform:translateY(-8px);
 
 }
 
@@ -157,39 +178,39 @@ body{
 
 }
 
-/* ==========================================
-   Main Editor
-========================================== */
+/* ===========================
+   MAIN EDITOR
+=========================== */
 
 .editor{
 
     width:90%;
 
-    max-width:1300px;
+    max-width:1400px;
 
     margin:50px auto;
 
     display:grid;
 
-    grid-template-columns:1fr 1fr;
+    grid-template-columns:420px 1fr;
 
     gap:40px;
 
 }
 
-/* ==========================================
-   Form Panel
-========================================== */
+/* ===========================
+   FORM PANEL
+=========================== */
 
 .form-panel{
 
     background:white;
 
+    border-radius:20px;
+
     padding:35px;
 
-    border-radius:15px;
-
-    box-shadow:0 10px 25px rgba(0,0,0,.1);
+    box-shadow:0 15px 35px rgba(0,0,0,.1);
 
 }
 
@@ -208,11 +229,11 @@ body{
 
     padding:15px;
 
-    margin-bottom:18px;
-
-    border:1px solid #ccc;
+    border:1px solid #ddd;
 
     border-radius:10px;
+
+    margin-bottom:18px;
 
     font-size:16px;
 
@@ -224,11 +245,43 @@ body{
 
     resize:vertical;
 
+    min-height:140px;
+
 }
 
-/* ==========================================
-   Preview Panel
-========================================== */
+.form-panel button{
+
+    width:100%;
+
+    padding:16px;
+
+    background:#8B0000;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.form-panel button:hover{
+
+    background:#a00020;
+
+}
+
+/* ===========================
+   PREVIEW PANEL
+=========================== */
 
 .preview-panel{
 
@@ -240,33 +293,35 @@ body{
 
 }
 
-/* ==========================================
-   Invitation Card
-========================================== */
+/* ===========================
+   INVITATION CARD
+=========================== */
 
 .invitation-card{
 
     width:100%;
 
+    max-width:700px;
+
     background:white;
 
-    border:8px solid #8B0000;
+    border-radius:25px;
 
-    border-radius:20px;
-
-    padding:40px;
+    padding:50px;
 
     text-align:center;
 
-    box-shadow:0 10px 30px rgba(0,0,0,.15);
+    border:8px solid #8B0000;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+
+    transition:.4s;
 
 }
 
 .invitation-card h4{
 
-    color:#8B0000;
-
-    font-size:28px;
+    font-size:30px;
 
     margin-bottom:25px;
 
@@ -282,13 +337,11 @@ body{
 
 .invitation-card h1{
 
-    font-size:42px;
+    font-size:44px;
 
-    color:#8B0000;
+    line-height:1.5;
 
     margin-bottom:30px;
-
-    line-height:1.4;
 
 }
 
@@ -298,33 +351,162 @@ body{
 
     line-height:1.8;
 
-    margin-bottom:30px;
+    margin-bottom:35px;
+
+}
+
+.details{
+
+    margin-top:25px;
 
 }
 
 .details p{
 
-    margin:12px 0;
-
     font-size:18px;
+
+    margin:14px 0;
+
+}
+/* ===========================
+   FLORAL THEME
+=========================== */
+
+.invitation-card.floral{
+
+    background:linear-gradient(135deg,#fff7f9,#ffeef3);
+
+    color:#7b001c;
+
+    border:8px solid #d63384;
 
 }
 
-/* ==========================================
-   Mobile
-========================================== */
+.invitation-card.floral h4,
+.invitation-card.floral h1{
 
-@media(max-width:900px){
+    color:#b22222;
 
-    .template-grid{
+}
 
-        grid-template-columns:repeat(2,1fr);
+/* ===========================
+   ROYAL THEME
+=========================== */
+
+.invitation-card.royal{
+
+    background:linear-gradient(135deg,#0f2d6d,#1f4ba5);
+
+    color:#ffffff;
+
+    border:8px solid gold;
+
+}
+
+.invitation-card.royal h4,
+.invitation-card.royal h1{
+
+    color:#ffd700;
+
+}
+
+/* ===========================
+   LUXURY THEME
+=========================== */
+
+.invitation-card.luxury{
+
+    background:linear-gradient(135deg,#111111,#2b2b2b);
+
+    color:#f5f5f5;
+
+    border:8px solid #d4af37;
+
+}
+
+.invitation-card.luxury h4,
+.invitation-card.luxury h1{
+
+    color:#d4af37;
+
+}
+
+/* ===========================
+   MINIMAL THEME
+=========================== */
+
+.invitation-card.minimal{
+
+    background:#ffffff;
+
+    color:#444;
+
+    border:3px solid #cccccc;
+
+}
+
+.invitation-card.minimal h4,
+.invitation-card.minimal h1{
+
+    color:#444;
+
+}
+
+/* ===========================
+   SMOOTH ANIMATION
+=========================== */
+
+.invitation-card{
+
+    animation:fadeCard .35s ease;
+
+}
+
+@keyframes fadeCard{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.97);
 
     }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+/* ===========================
+   MOBILE RESPONSIVE
+=========================== */
+
+@media(max-width:1100px){
 
     .editor{
 
         grid-template-columns:1fr;
+
+    }
+
+    .preview-panel{
+
+        margin-top:20px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .template-grid{
+
+        grid-template-columns:repeat(2,1fr);
 
     }
 
@@ -334,9 +516,21 @@ body{
 
     }
 
+    .invitation-card{
+
+        padding:35px;
+
+    }
+
+    .invitation-card h1{
+
+        font-size:34px;
+
+    }
+
 }
 
-@media(max-width:600px){
+@media(max-width:500px){
 
     .template-grid{
 
@@ -346,7 +540,7 @@ body{
 
     .header h1{
 
-        font-size:32px;
+        font-size:30px;
 
     }
 
@@ -356,11 +550,46 @@ body{
 
     }
 
+    .hero p{
+
+        font-size:17px;
+
+    }
+
+    .form-panel{
+
+        padding:25px;
+
+    }
+
+    .invitation-card{
+
+        padding:25px;
+
+    }
+
+    .invitation-card h4{
+
+        font-size:24px;
+
+    }
+
     .invitation-card h1{
 
-        font-size:30px;
+        font-size:28px;
+
+    }
+
+    #previewMessage{
+
+        font-size:16px;
+
+    }
+
+    .details p{
+
+        font-size:16px;
 
     }
 
 }
-```
