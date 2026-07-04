@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Indian Wedding Card Maker</title>
+
+    <link rel="stylesheet" href="css/main.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <h1>💍 Indian Wedding Card Maker</h1>
+
+        <p>Create beautiful wedding invitations in minutes.</p>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <h2>Design Your Dream Wedding Card</h2>
+
+        <p>
+            Choose a beautiful template, personalize it,
+            and download your invitation in seconds.
+        </p>
+
+    </section>
+
+    <!-- ================= TEMPLATE SECTION ================= -->
+
+    <section class="templates">
+
+        <h2>Choose Your Template</h2>
+
+        <div class="template-grid">
+
+            <div class="template-card active" data-template="floral">
+                🌸 Floral
+            </div>
+
+            <div class="template-card" data-template="royal">
+                👑 Royal
+            </div>
+
+            <div class="template-card" data-template="luxury">
+                ✨ Luxury
+            </div>
+
+            <div class="template-card" data-template="minimal">
+                🤍 Minimal
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= MAIN EDITOR ================= -->
+
+    <main class="editor">
+
+        <!-- LEFT PANEL -->
+
+        <section class="form-panel">
+
+            <h2>Wedding Details</h2>
+
+            <input
+                type="text"
+                id="bride"
+                placeholder="Bride Name"
+            >
+
+            <input
+                type="text"
+                id="groom"
+                placeholder="Groom Name"
+            >
+
+            <input
+                type="date"
+                id="date"
+            >
+
+            <input
+                type="time"
+                id="time"
+            >
+
+            <input
+                type="text"
+                id="venue"
+                placeholder="Wedding Venue"
+            >
+
+            <textarea
+                id="message"
+                rows="5"
+                placeholder="Invitation Message"
+            ></textarea>
+
+        </section>
+
+        <!-- RIGHT PANEL -->
+
+        <section class="preview-panel">
+
+            <div class="invitation-card" id="invitationCard">
+
+                <h4>💍 Wedding Invitation 💍</h4>
+
+                <p class="family-text">
+                    Together with our families
+                </p>
+
+                <h1>
+
+                    <span id="previewBride">
+                        Bride
+                    </span>
+
+                    <br>
+
+                    ❤️
+
+                    <br>
+
+                    <span id="previewGroom">
+                        Groom
+                    </span>
+
+                </h1>
+
+                <p id="previewMessage">
+                    Request the pleasure of your gracious presence
+                    at our wedding ceremony.
+                </p>
+
+                <div class="details">
+
+                    <p>
+
+                        📅
+                        <span id="previewDate">
+                            Wedding Date
+                        </span>
+
+                    </p>
+
+                    <p>
+
+                        🕒
+                        <span id="previewTime">
+                            Wedding Time
+                        </span>
+
+                    </p>
+
+                    <p>
+
+                        📍
+                        <span id="previewVenue">
+                            Wedding Venue
+                        </span>
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
+```
