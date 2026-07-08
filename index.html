@@ -1,106 +1,176 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
 
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Indian Wedding Card Maker</title>
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="css/main.css">
+    <title>Indian Wedding Invitation Studio</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Main CSS -->
+
+    <link rel="stylesheet"
+        href="css/main.css">
 
 </head>
 
 <body>
 
-    <!-- =========================
-            HEADER
-    ========================== -->
+    <!-- ==========================================
+                    HEADER
+    ========================================== -->
 
     <header class="header">
 
-        <h1>💍 Indian Wedding Card Maker</h1>
+        <h1>
+
+            💍 Indian Wedding Invitation Studio
+
+        </h1>
 
         <p>
-            Design elegant wedding invitations in minutes.
+
+            Create beautiful wedding invitations with live preview.
+
         </p>
 
     </header>
 
-    <!-- =========================
-            HERO SECTION
-    ========================== -->
+    <!-- ==========================================
+                    HERO
+    ========================================== -->
 
     <section class="hero">
 
-        <h2>Create Beautiful Wedding Invitations</h2>
+        <h2>
+
+            Create Beautiful Wedding Invitations
+
+        </h2>
 
         <p>
 
-            Choose your favorite design,
-            personalize every detail,
-            preview instantly,
+            Choose your favorite template,
+            customize every detail,
+            preview instantly
             and download your invitation.
 
         </p>
 
     </section>
 
-    <!-- =========================
-            TEMPLATE SECTION
-    ========================== -->
+    <!-- ==========================================
+                TEMPLATE SECTION
+    ========================================== -->
 
     <section class="templates">
 
-        <h2>Select a Template</h2>
+        <h2>
+
+            Select a Template
+
+        </h2>
 
         <div class="template-grid">
 
-            <div class="template-card active"
+            <div
+                class="template-card active"
                 data-template="floral">
 
                 🌸 Floral
 
             </div>
 
-            <div class="template-card"
+            <div
+                class="template-card"
                 data-template="royal">
 
                 👑 Royal
 
             </div>
 
-            <div class="template-card"
+            <div
+                class="template-card"
                 data-template="luxury">
 
                 ✨ Luxury
 
             </div>
 
-            <div class="template-card"
+            <div
+                class="template-card"
                 data-template="minimal">
 
                 🤍 Minimal
 
             </div>
 
+            <div
+                class="template-card"
+                data-template="traditional">
+
+                🪔 Traditional
+
+            </div>
+
+            <div
+                class="template-card"
+                data-template="palace">
+
+                🏰 Palace
+
+            </div>
+
+            <div
+                class="template-card"
+                data-template="garden">
+
+                🌿 Garden
+
+            </div>
+
+            <div
+                class="template-card"
+                data-template="golden">
+
+                🌟 Golden
+
+            </div>
+
         </div>
 
-    </section>
-
-    <!-- =========================
-            MAIN SECTION
-    ========================== -->
+    </section>    <!-- ==========================================
+                    MAIN EDITOR
+    ========================================== -->
 
     <main class="editor">
 
-        <!-- LEFT PANEL -->
+        <!-- ==========================================
+                        LEFT PANEL
+        ========================================== -->
 
         <section class="form-panel">
 
-            <h2>Wedding Details</h2>
+            <h2>
+
+                Wedding Details
+
+            </h2>
 
             <input
                 type="text"
@@ -111,6 +181,28 @@
                 type="text"
                 id="groom"
                 placeholder="Groom Name">
+
+            <label>
+
+                Bride Photo
+
+            </label>
+
+            <input
+                type="file"
+                id="bridePhoto"
+                accept="image/*">
+
+            <label>
+
+                Groom Photo
+
+            </label>
+
+            <input
+                type="file"
+                id="groomPhoto"
+                accept="image/*">
 
             <input
                 type="date"
@@ -130,22 +222,108 @@
                 rows="5"
                 placeholder="Invitation Message"></textarea>
 
-            <button
-                id="downloadBtn">
+            <hr>
 
-                Download Invitation
+            <h3>
+
+                Card Font
+
+            </h3>
+
+            <select id="fontSelector">
+
+                <option value="cinzel">
+
+                    Cinzel
+
+                </option>
+
+                <option value="greatvibes">
+
+                    Great Vibes
+
+                </option>
+
+                <option value="playfair">
+
+                    Playfair Display
+
+                </option>
+
+                <option value="poppins">
+
+                    Poppins
+
+                </option>
+
+            </select>
+
+            <h3>
+
+                Border Style
+
+            </h3>
+
+            <select id="borderStyle">
+
+                <option value="classic">
+
+                    Classic
+
+                </option>
+
+                <option value="double">
+
+                    Double
+
+                </option>
+
+                <option value="dashed">
+
+                    Dashed
+
+                </option>
+
+                <option value="gold">
+
+                    Gold
+
+                </option>
+
+            </select>
+
+            <h3>
+
+                Theme Color
+
+            </h3>
+
+            <input
+                type="color"
+                id="themeColor"
+                value="#8B0000">
+
+            <button id="downloadBtn">
+
+                📥 Download Invitation
 
             </button>
 
-        </section>
-
-        <!-- RIGHT PANEL -->
+        </section>        <!-- ==========================================
+                        RIGHT PANEL
+        ========================================== -->
 
         <section class="preview-panel">
 
             <div
-                class="invitation-card floral"
+                class="invitation-card floral classic cinzel"
                 id="invitationCard">
+
+                <div class="top-decoration">
+
+                    ✿ ❀ ✿ ❀ ✿
+
+                </div>
 
                 <h4>
 
@@ -158,6 +336,20 @@
                     Together with our families
 
                 </p>
+
+                <div class="couple-photos">
+
+                    <img
+                        id="previewBridePhoto"
+                        src="https://via.placeholder.com/140?text=Bride"
+                        alt="Bride">
+
+                    <img
+                        id="previewGroomPhoto"
+                        src="https://via.placeholder.com/140?text=Groom"
+                        alt="Groom">
+
+                </div>
 
                 <h1>
 
@@ -225,15 +417,700 @@
 
                 </div>
 
+                <div class="bottom-decoration">
+
+                    ✿ ❀ ✿ ❀ ✿
+
+                </div>
+
             </div>
 
         </section>
 
-    </main>
+    </main>    <!-- ==========================================
+                DESIGN STUDIO
+    ========================================== -->
+
+    <section class="design-studio">
+
+        <h2>
+
+            🎨 Design Studio
+
+        </h2>
+
+        <div class="design-grid">
+
+            <!-- Background -->
+
+            <div class="design-card">
+
+                <h3>
+
+                    🖼 Background
+
+                </h3>
+
+                <select id="backgroundSelector">
+
+                    <option value="none">
+
+                        None
+
+                    </option>
+
+                    <option value="floral">
+
+                        Floral Pink
+
+                    </option>
+
+                    <option value="royal">
+
+                        Royal Blue
+
+                    </option>
+
+                    <option value="gold">
+
+                        Golden Luxury
+
+                    </option>
+
+                    <option value="mandala">
+
+                        Mandala
+
+                    </option>
+
+                    <option value="maroon">
+
+                        Maroon Silk
+
+                    </option>
+
+                    <option value="lotus">
+
+                        Lotus
+
+                    </option>
+
+                    <option value="peacock">
+
+                        Peacock
+
+                    </option>
+
+                    <option value="leaves">
+
+                        Green Leaves
+
+                    </option>
+
+                    <option value="classic">
+
+                        Classic Cream
+
+                    </option>
+
+                    <option value="red">
+
+                        Traditional Red
+
+                    </option>
+
+                </select>
+
+            </div>
+
+            <!-- Decoration -->
+
+            <div class="design-card">
+
+                <h3>
+
+                    🌸 Decoration
+
+                </h3>
+
+                <select id="decorationSelector">
+
+                    <option value="none">
+
+                        None
+
+                    </option>
+
+                    <option value="flowers">
+
+                        Flowers
+
+                    </option>
+
+                    <option value="rings">
+
+                        Wedding Rings
+
+                    </option>
+
+                    <option value="ganesh">
+
+                        Ganesh Ji
+
+                    </option>
+
+                    <option value="kalash">
+
+                        Kalash
+
+                    </option>
+
+                    <option value="hearts">
+
+                        Hearts
+
+                    </option>
+
+                    <option value="om">
+
+                        Om
+
+                    </option>
+
+                    <option value="swastik">
+
+                        Swastik
+
+                    </option>
+
+                </select>
+
+            </div>
+
+            <!-- Card Size -->
+
+            <div class="design-card">
+
+                <h3>
+
+                    📐 Card Size
+
+                </h3>
+
+                <select id="cardSize">
+
+                    <option value="portrait">
+
+                        Portrait
+
+                    </option>
+
+                    <option value="square">
+
+                        Square
+
+                    </option>
+
+                    <option value="landscape">
+
+                        Landscape
+
+                    </option>
+
+                    <option value="instagram">
+
+                        Instagram Post
+
+                    </option>
+
+                    <option value="story">
+
+                        Instagram Story
+
+                    </option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+    </section>    <!-- ==========================================
+                EXTRA CUSTOMIZATION
+    ========================================== -->
+
+    <section class="extras">
+
+        <h2>
+
+            ⚙️ Extra Customization
+
+        </h2>
+
+        <div class="extras-grid">
+
+            <!-- Music -->
+
+            <div class="extra-card">
+
+                <h3>
+
+                    🎵 Background Music
+
+                </h3>
+
+                <select id="musicSelector">
+
+                    <option value="none">
+
+                        No Music
+
+                    </option>
+
+                    <option value="shehnai">
+
+                        Traditional Shehnai
+
+                    </option>
+
+                    <option value="flute">
+
+                        Indian Flute
+
+                    </option>
+
+                    <option value="sitar">
+
+                        Sitar Instrumental
+
+                    </option>
+
+                    <option value="bells">
+
+                        Wedding Bells
+
+                    </option>
+
+                </select>
+
+                <div class="music-buttons">
+
+                    <button id="playMusic">
+
+                        ▶ Play
+
+                    </button>
+
+                    <button id="pauseMusic">
+
+                        ⏸ Pause
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Preview Theme -->
+
+            <div class="extra-card">
+
+                <h3>
+
+                    🌙 Preview Theme
+
+                </h3>
+
+                <select id="previewMode">
+
+                    <option value="light">
+
+                        Light
+
+                    </option>
+
+                    <option value="dark">
+
+                        Dark
+
+                    </option>
+
+                    <option value="sepia">
+
+                        Sepia
+
+                    </option>
+
+                </select>
+
+            </div>
+
+            <!-- QR Code -->
+
+            <div class="extra-card">
+
+                <h3>
+
+                    📱 QR Code
+
+                </h3>
+
+                <input
+
+                    type="text"
+
+                    id="qrLink"
+
+                    placeholder="https://example.com">
+
+                <button id="generateQR">
+
+                    Generate QR Code
+
+                </button>
+
+                <div id="qrContainer">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+                ACTION BUTTONS
+    ========================================== -->
+
+    <section class="actions">
+
+        <button id="printBtn">
+
+            🖨 Print Invitation
+
+        </button>
+
+        <button id="shareBtn">
+
+            📤 Share Invitation
+
+        </button>
+
+        <button id="resetBtn">
+
+            🔄 Reset Invitation
+
+        </button>
+
+    </section>    <!-- ==========================================
+                SHARE SECTION
+    ========================================== -->
+
+    <section class="share-section">
+
+        <h2>
+
+            Share Your Invitation
+
+        </h2>
+
+        <div class="share-grid">
+
+            <button
+                class="share-option"
+                id="shareWhatsapp">
+
+                🟢 WhatsApp
+
+            </button>
+
+            <button
+                class="share-option"
+                id="shareFacebook">
+
+                🔵 Facebook
+
+            </button>
+
+            <button
+                class="share-option"
+                id="shareTwitter">
+
+                🐦 X (Twitter)
+
+            </button>
+
+            <button
+                class="share-option"
+                id="copyLink">
+
+                📋 Copy Link
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+                FEATURES
+    ========================================== -->
+
+    <section class="features">
+
+        <div class="feature">
+
+            <div class="feature-icon">
+
+                🎨
+
+            </div>
+
+            <h3>
+
+                Premium Templates
+
+            </h3>
+
+            <p>
+
+                Choose from multiple elegant wedding invitation designs.
+
+            </p>
+
+        </div>
+
+        <div class="feature">
+
+            <div class="feature-icon">
+
+                📷
+
+            </div>
+
+            <h3>
+
+                Couple Photos
+
+            </h3>
+
+            <p>
+
+                Upload bride and groom photos instantly.
+
+            </p>
+
+        </div>
+
+        <div class="feature">
+
+            <div class="feature-icon">
+
+                🌈
+
+            </div>
+
+            <h3>
+
+                Theme Colors
+
+            </h3>
+
+            <p>
+
+                Customize your invitation using unlimited colors.
+
+            </p>
+
+        </div>
+
+        <div class="feature">
+
+            <div class="feature-icon">
+
+                ✍️
+
+            </div>
+
+            <h3>
+
+                Elegant Fonts
+
+            </h3>
+
+            <p>
+
+                Select beautiful fonts for a premium invitation.
+
+            </p>
+
+        </div>
+
+        <div class="feature">
+
+            <div class="feature-icon">
+
+                📥
+
+            </div>
+
+            <h3>
+
+                Download PNG
+
+            </h3>
+
+            <p>
+
+                Save your invitation as a high-quality image.
+
+            </p>
+
+        </div>
+
+        <div class="feature">
+
+            <div class="feature-icon">
+
+                📱
+
+            </div>
+
+            <h3>
+
+                Mobile Friendly
+
+            </h3>
+
+            <p>
+
+                Responsive layout that works on desktop, tablet and mobile.
+
+            </p>
+
+        </div>
+
+    </section>    <!-- ==========================================
+                LIVE PREVIEW TOOLS
+    ========================================== -->
+
+    <section class="preview-tools">
+
+        <h2>
+
+            Preview Tools
+
+        </h2>
+
+        <div class="tool-grid">
+
+            <button id="zoomIn">
+
+                🔍 Zoom In
+
+            </button>
+
+            <button id="zoomOut">
+
+                🔎 Zoom Out
+
+            </button>
+
+            <button id="fullscreenBtn">
+
+                🖥 Full Screen
+
+            </button>
+
+            <button id="confettiBtn">
+
+                🎉 Celebrate
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+                AUDIO PLAYER
+    ========================================== -->
+
+    <audio
+        id="backgroundAudio"
+        loop>
+
+        <source
+            id="audioSource"
+            src=""
+            type="audio/mpeg">
+
+    </audio>
+
+    <!-- ==========================================
+                LOADING SCREEN
+    ========================================== -->
+
+    <div
+        id="loadingScreen"
+        class="loading-screen">
+
+        <div class="loader">
+
+            💍
+
+        </div>
+
+        <p>
+
+            Preparing Your Wedding Invitation...
+
+        </p>
+
+    </div>    <!-- ==========================================
+                    FOOTER
+    ========================================== -->
+
+    <footer class="footer">
+
+        <p>
+
+            Made with ❤️ using HTML, CSS & JavaScript
+
+        </p>
+
+        <p>
+
+            Indian Wedding Invitation Studio
+            Version 2.4
+
+        </p>
+
+    </footer>
+
+    <!-- ==========================================
+                EXTERNAL LIBRARIES
+    ========================================== -->
+
+    <!-- html2canvas -->
+
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+
+    <!-- QR Code -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <!-- Canvas Confetti -->
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+    <!-- ==========================================
+                MAIN JAVASCRIPT
+    ========================================== -->
 
     <script src="js/main.js"></script>
 
 </body>
 
 </html>
-```

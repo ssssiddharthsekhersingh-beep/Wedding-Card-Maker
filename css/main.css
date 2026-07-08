@@ -1,18 +1,12 @@
-/* =====================================================
-   INDIAN WEDDING CARD MAKER
-   Version 2.0
-   Author: Siddharth
-===================================================== */
+/* ==========================================
+        GOOGLE FONTS
+========================================== */
 
-/* ===========================
-   GOOGLE FONT
-=========================== */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap');
 
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
-
-/* ===========================
-   RESET
-=========================== */
+/* ==========================================
+        RESET
+========================================== */
 
 *{
     margin:0;
@@ -20,63 +14,81 @@
     box-sizing:border-box;
 }
 
-body{
+html{
 
-    font-family:'Poppins',sans-serif;
-
-    background:#f4f1ea;
-
-    color:#333;
+    scroll-behavior:smooth;
 
 }
 
-/* ===========================
-   HEADER
-=========================== */
+body{
+
+    background:#f8f5f2;
+
+    font-family:'Poppins',sans-serif;
+
+    color:#333;
+
+    line-height:1.6;
+
+}
+
+/* ==========================================
+        CONTAINER
+========================================== */
+
+section{
+
+    width:90%;
+
+    max-width:1400px;
+
+    margin:50px auto;
+
+}
+
+/* ==========================================
+        HEADER
+========================================== */
 
 .header{
 
-    background:linear-gradient(135deg,#7b001c,#b22222);
+    background:linear-gradient(135deg,#8B0000,#b71c1c);
 
     color:#fff;
 
     text-align:center;
 
-    padding:35px 20px;
+    padding:70px 20px;
 
-    box-shadow:0 5px 20px rgba(0,0,0,.2);
+    border-radius:0 0 30px 30px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
 
 }
 
 .header h1{
 
-    font-size:42px;
+    font-size:3rem;
 
-    margin-bottom:10px;
+    font-family:'Cinzel',serif;
 
-    font-weight:700;
+    margin-bottom:15px;
 
 }
 
 .header p{
 
-    font-size:18px;
+    font-size:1.2rem;
 
-    opacity:.95;
+    opacity:.9;
 
 }
 
-/* ===========================
-   HERO
-=========================== */
+/* ==========================================
+        HERO
+========================================== */
 
 .hero{
-
-    width:90%;
-
-    max-width:1100px;
-
-    margin:60px auto;
 
     text-align:center;
 
@@ -84,11 +96,13 @@ body{
 
 .hero h2{
 
-    font-size:46px;
+    font-size:2.5rem;
 
     color:#8B0000;
 
-    margin-bottom:20px;
+    margin-bottom:15px;
+
+    font-family:'Cinzel',serif;
 
 }
 
@@ -98,37 +112,29 @@ body{
 
     margin:auto;
 
-    font-size:20px;
-
-    line-height:1.8;
+    font-size:1.1rem;
 
     color:#555;
 
-}
-
-/* ===========================
-   TEMPLATE SECTION
-=========================== */
+}/* ==========================================
+        TEMPLATE SECTION
+========================================== */
 
 .templates{
 
-    width:90%;
-
-    max-width:1200px;
-
-    margin:auto;
-
-    margin-bottom:60px;
+    text-align:center;
 
 }
 
 .templates h2{
 
-    text-align:center;
+    font-size:2.6rem;
 
     color:#8B0000;
 
-    margin-bottom:30px;
+    font-family:'Cinzel',serif;
+
+    margin-bottom:40px;
 
 }
 
@@ -136,7 +142,7 @@ body{
 
     display:grid;
 
-    grid-template-columns:repeat(4,1fr);
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
 
     gap:25px;
 
@@ -146,21 +152,19 @@ body{
 
     background:#fff;
 
-    padding:22px;
+    border-radius:20px;
 
-    border-radius:15px;
+    padding:35px;
 
-    cursor:pointer;
-
-    text-align:center;
-
-    font-size:20px;
+    font-size:2rem;
 
     font-weight:600;
 
+    cursor:pointer;
+
     transition:.35s;
 
-    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
 
 }
 
@@ -168,76 +172,111 @@ body{
 
     transform:translateY(-8px);
 
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+
 }
 
 .template-card.active{
 
     background:#8B0000;
 
-    color:white;
+    color:#fff;
 
 }
 
-/* ===========================
-   MAIN EDITOR
-=========================== */
+/* ==========================================
+        MAIN EDITOR
+========================================== */
 
 .editor{
 
-    width:90%;
-
-    max-width:1400px;
-
-    margin:50px auto;
-
     display:grid;
 
-    grid-template-columns:420px 1fr;
+    grid-template-columns:380px 1fr;
 
     gap:40px;
 
+    align-items:start;
+
 }
 
-/* ===========================
-   FORM PANEL
-=========================== */
+/* ==========================================
+        FORM PANEL
+========================================== */
 
 .form-panel{
 
-    background:white;
-
-    border-radius:20px;
+    background:#fff;
 
     padding:35px;
 
-    box-shadow:0 15px 35px rgba(0,0,0,.1);
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    position:sticky;
+
+    top:20px;
 
 }
 
 .form-panel h2{
 
-    color:#8B0000;
+    text-align:center;
 
     margin-bottom:25px;
 
+    color:#8B0000;
+
+    font-family:'Cinzel',serif;
+
 }
 
+.form-panel h3{
+
+    margin:25px 0 12px;
+
+    color:#8B0000;
+
+}
+
+.form-panel label{
+
+    display:block;
+
+    margin-top:15px;
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+}
+
+/* ==========================================
+        INPUTS
+========================================== */
+
 .form-panel input,
-.form-panel textarea{
+
+.form-panel textarea,
+
+.form-panel select{
 
     width:100%;
 
-    padding:15px;
+    padding:14px 16px;
+
+    margin-bottom:15px;
 
     border:1px solid #ddd;
 
     border-radius:10px;
 
-    margin-bottom:18px;
+    font-size:1rem;
 
-    font-size:16px;
+    transition:.3s;
 
-    font-family:'Poppins',sans-serif;
+    background:#fff;
 
 }
 
@@ -245,43 +284,69 @@ body{
 
     resize:vertical;
 
-    min-height:140px;
+}
+
+.form-panel input:focus,
+
+.form-panel textarea:focus,
+
+.form-panel select:focus{
+
+    outline:none;
+
+    border-color:#8B0000;
+
+    box-shadow:0 0 12px rgba(139,0,0,.2);
 
 }
 
-.form-panel button{
+/* ==========================================
+        BUTTONS
+========================================== */
 
-    width:100%;
-
-    padding:16px;
+button{
 
     background:#8B0000;
 
-    color:white;
+    color:#fff;
 
     border:none;
 
     border-radius:10px;
 
+    padding:14px 22px;
+
     cursor:pointer;
-
-    font-size:17px;
-
-    font-weight:600;
 
     transition:.3s;
 
-}
+    font-size:1rem;
 
-.form-panel button:hover{
-
-    background:#a00020;
+    font-weight:600;
 
 }
 
-/* ===========================
-   PREVIEW PANEL
-=========================== */
+button:hover{
+
+    background:#a80000;
+
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+
+}
+
+#downloadBtn{
+
+    width:100%;
+
+    margin-top:20px;
+
+    font-size:1.05rem;
+
+}/* ==========================================
+        PREVIEW PANEL
+========================================== */
 
 .preview-panel{
 
@@ -293,200 +358,908 @@ body{
 
 }
 
-/* ===========================
-   INVITATION CARD
-=========================== */
+/* ==========================================
+        INVITATION CARD
+========================================== */
 
 .invitation-card{
 
-    width:100%;
+    width:700px;
 
-    max-width:700px;
+    min-height:950px;
 
-    background:white;
+    background:linear-gradient(135deg,#fffdf8,#fff5eb);
+
+    border:12px solid #b8860b;
 
     border-radius:25px;
 
-    padding:50px;
+    padding:60px 45px;
 
     text-align:center;
 
-    border:8px solid #8B0000;
+    position:relative;
 
-    box-shadow:0 20px 45px rgba(0,0,0,.15);
+    overflow:hidden;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.18);
 
     transition:.4s;
 
 }
 
+/* Decorative Border */
+
+.invitation-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:15px;
+
+    border:2px dashed rgba(184,134,11,.45);
+
+    border-radius:18px;
+
+    pointer-events:none;
+
+}
+
+/* ==========================================
+        DECORATION
+========================================== */
+
+.top-decoration,
+
+.bottom-decoration{
+
+    font-size:1.8rem;
+
+    color:#b8860b;
+
+    letter-spacing:10px;
+
+    margin:15px 0;
+
+}
+
+/* ==========================================
+        INVITATION TITLE
+========================================== */
+
 .invitation-card h4{
 
-    font-size:30px;
+    font-size:2rem;
 
-    margin-bottom:25px;
+    color:#8B0000;
+
+    font-family:'Cinzel',serif;
+
+    margin:25px 0 15px;
 
 }
 
 .family-text{
 
-    font-size:18px;
+    font-size:1.1rem;
 
-    margin-bottom:25px;
-
-}
-
-.invitation-card h1{
-
-    font-size:44px;
-
-    line-height:1.5;
+    color:#555;
 
     margin-bottom:30px;
 
 }
 
-#previewMessage{
+/* ==========================================
+        COUPLE PHOTOS
+========================================== */
 
-    font-size:18px;
+.couple-photos{
 
-    line-height:1.8;
+    display:flex;
 
-    margin-bottom:35px;
+    justify-content:center;
+
+    gap:35px;
+
+    margin:35px 0;
 
 }
 
+.couple-photos img{
+
+    width:150px;
+
+    height:150px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:6px solid #b8860b;
+
+    box-shadow:0 12px 25px rgba(0,0,0,.15);
+
+    transition:.3s;
+
+}
+
+.couple-photos img:hover{
+
+    transform:scale(1.08);
+
+}
+
+/* ==========================================
+        COUPLE NAMES
+========================================== */
+
+.invitation-card h1{
+
+    font-size:3.3rem;
+
+    color:#8B0000;
+
+    font-family:'Great Vibes',cursive;
+
+    line-height:1.4;
+
+    margin:25px 0;
+
+}
+
+/* ==========================================
+        INVITATION MESSAGE
+========================================== */
+
+#previewMessage{
+
+    font-size:1.1rem;
+
+    color:#444;
+
+    line-height:1.9;
+
+    margin:30px 0;
+
+    padding:0 20px;
+
+}
+
+/* ==========================================
+        DETAILS
+========================================== */
+
 .details{
 
-    margin-top:25px;
+    margin-top:40px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
 
 }
 
 .details p{
 
-    font-size:18px;
+    font-size:1.15rem;
 
-    margin:14px 0;
+    font-weight:600;
 
-}
-/* ===========================
-   FLORAL THEME
-=========================== */
-
-.invitation-card.floral{
-
-    background:linear-gradient(135deg,#fff7f9,#ffeef3);
-
-    color:#7b001c;
-
-    border:8px solid #d63384;
+    color:#333;
 
 }
 
-.invitation-card.floral h4,
-.invitation-card.floral h1{
+/* ==========================================
+        QR PREVIEW
+========================================== */
 
-    color:#b22222;
+.qr-preview{
 
-}
+    margin-top:35px;
 
-/* ===========================
-   ROYAL THEME
-=========================== */
+    display:flex;
 
-.invitation-card.royal{
-
-    background:linear-gradient(135deg,#0f2d6d,#1f4ba5);
-
-    color:#ffffff;
-
-    border:8px solid gold;
+    justify-content:center;
 
 }
 
-.invitation-card.royal h4,
-.invitation-card.royal h1{
+.qr-preview img,
 
-    color:#ffd700;
+.qr-preview canvas{
 
-}
+    width:120px;
 
-/* ===========================
-   LUXURY THEME
-=========================== */
+    height:120px;
 
-.invitation-card.luxury{
+    border:5px solid #fff;
 
-    background:linear-gradient(135deg,#111111,#2b2b2b);
+    border-radius:12px;
 
-    color:#f5f5f5;
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
 
-    border:8px solid #d4af37;
+}/* ==========================================
+        DESIGN STUDIO
+========================================== */
 
-}
-
-.invitation-card.luxury h4,
-.invitation-card.luxury h1{
-
-    color:#d4af37;
-
-}
-
-/* ===========================
-   MINIMAL THEME
-=========================== */
-
-.invitation-card.minimal{
+.design-studio,
+.extras{
 
     background:#ffffff;
 
-    color:#444;
+    border-radius:20px;
 
-    border:3px solid #cccccc;
+    padding:40px;
 
-}
-
-.invitation-card.minimal h4,
-.invitation-card.minimal h1{
-
-    color:#444;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
 
 }
 
-/* ===========================
-   SMOOTH ANIMATION
-=========================== */
+.design-studio h2,
+.extras h2{
 
-.invitation-card{
+    text-align:center;
 
-    animation:fadeCard .35s ease;
+    color:#8B0000;
+
+    font-family:'Cinzel',serif;
+
+    margin-bottom:35px;
+
+    font-size:2.2rem;
 
 }
 
-@keyframes fadeCard{
+.design-grid,
+.extras-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+}
+
+/* ==========================================
+        DESIGN CARDS
+========================================== */
+
+.design-card,
+.extra-card{
+
+    background:#fafafa;
+
+    border:1px solid #eee;
+
+    border-radius:16px;
+
+    padding:25px;
+
+    transition:.3s;
+
+}
+
+.design-card:hover,
+.extra-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.12);
+
+}
+
+.design-card h3,
+.extra-card h3{
+
+    color:#8B0000;
+
+    margin-bottom:18px;
+
+    font-size:1.2rem;
+
+}
+
+.design-card select,
+.extra-card select,
+.extra-card input{
+
+    width:100%;
+
+    padding:14px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    background:#fff;
+
+    font-size:1rem;
+
+}
+
+.design-card select:focus,
+.extra-card select:focus,
+.extra-card input:focus{
+
+    outline:none;
+
+    border-color:#8B0000;
+
+    box-shadow:0 0 10px rgba(139,0,0,.15);
+
+}
+
+/* ==========================================
+        MUSIC BUTTONS
+========================================== */
+
+.music-buttons{
+
+    display:flex;
+
+    gap:12px;
+
+    margin-top:18px;
+
+}
+
+.music-buttons button{
+
+    flex:1;
+
+}
+
+/* ==========================================
+        QR CONTAINER
+========================================== */
+
+#qrContainer{
+
+    margin-top:20px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:150px;
+
+}
+
+#qrContainer img,
+#qrContainer canvas{
+
+    background:#fff;
+
+    padding:10px;
+
+    border-radius:10px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.12);
+
+}
+
+/* ==========================================
+        ACTION BUTTONS
+========================================== */
+
+.actions{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+}
+
+.actions button{
+
+    min-width:220px;
+
+    font-size:1rem;
+
+    padding:15px 25px;
+
+}
+
+/* ==========================================
+        SHARE SECTION
+========================================== */
+
+.share-section{
+
+    text-align:center;
+
+}
+
+.share-section h2{
+
+    font-family:'Cinzel',serif;
+
+    color:#8B0000;
+
+    margin-bottom:30px;
+
+}
+
+.share-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+
+}
+
+.share-option{
+
+    background:#ffffff;
+
+    color:#333;
+
+    border:2px solid #8B0000;
+
+    border-radius:14px;
+
+    padding:18px;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.share-option:hover{
+
+    background:#8B0000;
+
+    color:#fff;
+
+}/* ==========================================
+        PREVIEW TOOLS
+========================================== */
+
+.preview-tools{
+
+    background:#ffffff;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.preview-tools h2{
+
+    text-align:center;
+
+    color:#8B0000;
+
+    font-family:'Cinzel',serif;
+
+    margin-bottom:30px;
+
+}
+
+.tool-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+
+}
+
+.tool-grid button{
+
+    padding:18px;
+
+    font-size:1rem;
+
+}
+
+/* ==========================================
+        LOADING SCREEN
+========================================== */
+
+.loading-screen{
+
+    position:fixed;
+
+    inset:0;
+
+    background:#ffffff;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:9999;
+
+    transition:.5s;
+
+}
+
+.loader{
+
+    font-size:5rem;
+
+    animation:spin 2s linear infinite;
+
+}
+
+.loading-screen p{
+
+    margin-top:20px;
+
+    font-size:1.2rem;
+
+    color:#8B0000;
+
+    font-weight:600;
+
+}
+
+@keyframes spin{
 
     from{
 
-        opacity:0;
-
-        transform:scale(.97);
+        transform:rotate(0deg);
 
     }
 
     to{
 
-        opacity:1;
-
-        transform:scale(1);
+        transform:rotate(360deg);
 
     }
 
 }
 
-/* ===========================
-   MOBILE RESPONSIVE
-=========================== */
+/* ==========================================
+        FOOTER
+========================================== */
 
-@media(max-width:1100px){
+.footer{
+
+    background:#8B0000;
+
+    color:#fff;
+
+    text-align:center;
+
+    padding:40px 20px;
+
+    margin-top:70px;
+
+}
+
+.footer p{
+
+    margin:8px 0;
+
+}
+
+/* ==========================================
+        TEMPLATE THEMES
+========================================== */
+
+.invitation-card.floral{
+
+    background:linear-gradient(135deg,#fff7fa,#ffe3ef);
+
+}
+
+.invitation-card.royal{
+
+    background:linear-gradient(135deg,#0b3d91,#4f83cc);
+
+    color:#fff;
+
+}
+
+.invitation-card.luxury{
+
+    background:linear-gradient(135deg,#fff8dc,#f5d76e);
+
+}
+
+.invitation-card.minimal{
+
+    background:#ffffff;
+
+    border:4px solid #dddddd;
+
+}
+
+/* ==========================================
+        BACKGROUND THEMES
+========================================== */
+
+.bg-floral{
+
+    background:linear-gradient(135deg,#fff0f5,#ffd6e8);
+
+}
+
+.bg-royal{
+
+    background:linear-gradient(135deg,#0b3d91,#1976d2);
+
+    color:#fff;
+
+}
+
+.bg-gold{
+
+    background:linear-gradient(135deg,#fff7d6,#ffd54f);
+
+}
+
+.bg-mandala{
+
+    background:linear-gradient(135deg,#fff8ef,#f5deb3);
+
+}
+
+.bg-maroon{
+
+    background:linear-gradient(135deg,#4a0000,#8b0000);
+
+    color:#fff;
+
+}
+
+.bg-lotus{
+
+    background:linear-gradient(135deg,#ffe4ef,#ffc0cb);
+
+}
+
+.bg-peacock{
+
+    background:linear-gradient(135deg,#00695c,#26a69a);
+
+    color:#fff;
+
+}
+
+.bg-leaves{
+
+    background:linear-gradient(135deg,#e8f5e9,#81c784);
+
+}
+
+.bg-classic{
+
+    background:#fffaf0;
+
+}
+
+.bg-red{
+
+    background:linear-gradient(135deg,#8b0000,#d32f2f);
+
+    color:#fff;
+
+}/* ==========================================
+        FONT STYLES
+========================================== */
+
+.cinzel{
+
+    font-family:'Cinzel',serif;
+
+}
+
+.greatvibes{
+
+    font-family:'Great Vibes',cursive;
+
+}
+
+.playfair{
+
+    font-family:'Playfair Display',serif;
+
+}
+
+.poppins{
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+/* ==========================================
+        BORDER STYLES
+========================================== */
+
+.classic{
+
+    border:10px solid #b8860b;
+
+}
+
+.double{
+
+    border:12px double #8B0000;
+
+}
+
+.dashed{
+
+    border:8px dashed #8B0000;
+
+}
+
+.gold{
+
+    border:12px solid gold;
+
+    box-shadow:0 0 25px rgba(255,215,0,.45);
+
+}
+
+/* ==========================================
+        CARD SIZE CLASSES
+========================================== */
+
+.invitation-card.portrait{
+
+    width:700px;
+
+    min-height:950px;
+
+}
+
+.invitation-card.square{
+
+    width:700px;
+
+    min-height:700px;
+
+}
+
+.invitation-card.landscape{
+
+    width:950px;
+
+    min-height:650px;
+
+}
+
+.invitation-card.instagram{
+
+    width:1080px;
+
+    min-height:1080px;
+
+}
+
+.invitation-card.story{
+
+    width:720px;
+
+    min-height:1280px;
+
+}
+
+/* ==========================================
+        PREVIEW MODES
+========================================== */
+
+body.light-mode{
+
+    background:#f8f5f2;
+
+    color:#333;
+
+}
+
+body.dark-mode{
+
+    background:#1b1b1b;
+
+    color:#ffffff;
+
+}
+
+body.dark-mode section{
+
+    color:#ffffff;
+
+}
+
+body.dark-mode .form-panel,
+
+body.dark-mode .design-studio,
+
+body.dark-mode .extras,
+
+body.dark-mode .preview-tools,
+
+body.dark-mode .template-card,
+
+body.dark-mode .design-card,
+
+body.dark-mode .extra-card{
+
+    background:#2b2b2b;
+
+    color:#ffffff;
+
+}
+
+body.dark-mode input,
+
+body.dark-mode textarea,
+
+body.dark-mode select{
+
+    background:#3a3a3a;
+
+    color:#ffffff;
+
+    border-color:#666;
+
+}
+
+body.sepia-mode{
+
+    background:#f4ecd8;
+
+}
+
+body.sepia-mode .invitation-card{
+
+    filter:sepia(.35);
+
+}
+
+/* ==========================================
+        SMOOTH TRANSITIONS
+========================================== */
+
+.invitation-card,
+
+.template-card,
+
+.design-card,
+
+.extra-card,
+
+button,
+
+input,
+
+select,
+
+textarea{
+
+    transition:all .3s ease;
+
+}/* ==========================================
+        RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width:1200px){
 
     .editor{
 
@@ -494,102 +1267,513 @@ body{
 
     }
 
-    .preview-panel{
+    .form-panel{
 
-        margin-top:20px;
-
-    }
-
-}
-
-@media(max-width:768px){
-
-    .template-grid{
-
-        grid-template-columns:repeat(2,1fr);
-
-    }
-
-    .hero h2{
-
-        font-size:36px;
+        position:static;
 
     }
 
     .invitation-card{
 
-        padding:35px;
+        width:100%;
 
-    }
+        max-width:700px;
 
-    .invitation-card h1{
-
-        font-size:34px;
+        min-height:auto;
 
     }
 
 }
 
-@media(max-width:500px){
+@media (max-width:768px){
 
-    .template-grid{
+    section{
 
-        grid-template-columns:1fr;
+        width:95%;
+
+        margin:30px auto;
+
+    }
+
+    .header{
+
+        padding:50px 20px;
 
     }
 
     .header h1{
 
-        font-size:30px;
+        font-size:2.2rem;
 
     }
 
     .hero h2{
 
-        font-size:30px;
+        font-size:2rem;
 
     }
 
-    .hero p{
+    .template-grid,
 
-        font-size:17px;
+    .design-grid,
+
+    .extras-grid,
+
+    .share-grid,
+
+    .tool-grid{
+
+        grid-template-columns:1fr;
 
     }
 
-    .form-panel{
+    .couple-photos{
 
-        padding:25px;
+        flex-direction:column;
+
+        align-items:center;
+
+        gap:20px;
+
+    }
+
+    .couple-photos img{
+
+        width:130px;
+
+        height:130px;
 
     }
 
     .invitation-card{
 
-        padding:25px;
-
-    }
-
-    .invitation-card h4{
-
-        font-size:24px;
+        padding:30px 20px;
 
     }
 
     .invitation-card h1{
 
-        font-size:28px;
+        font-size:2.5rem;
 
     }
 
-    #previewMessage{
+    .invitation-card h4{
 
-        font-size:16px;
+        font-size:1.5rem;
+
+    }
+
+    .actions{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .actions button{
+
+        width:100%;
+
+    }
+
+}
+
+@media (max-width:480px){
+
+    .header h1{
+
+        font-size:1.8rem;
+
+    }
+
+    .hero h2{
+
+        font-size:1.6rem;
+
+    }
+
+    .templates h2,
+
+    .design-studio h2,
+
+    .extras h2,
+
+    .preview-tools h2{
+
+        font-size:1.6rem;
+
+    }
+
+    .invitation-card h1{
+
+        font-size:2rem;
 
     }
 
     .details p{
 
-        font-size:16px;
+        font-size:1rem;
 
     }
 
 }
+
+/* ==========================================
+        HOVER ANIMATIONS
+========================================== */
+
+.template-card:hover,
+
+.design-card:hover,
+
+.extra-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.couple-photos img:hover{
+
+    transform:scale(1.08) rotate(2deg);
+
+}
+
+/* ==========================================
+        FADE-IN ANIMATION
+========================================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+section{
+
+    animation:fadeUp .6s ease;
+
+}
+
+/* ==========================================
+        DECORATIVE CORNERS
+========================================== */
+
+.corner{
+
+    position:absolute;
+
+    font-size:2rem;
+
+    color:#d4af37;
+
+}
+
+.top-left{
+
+    top:15px;
+
+    left:15px;
+
+}
+
+.top-right{
+
+    top:15px;
+
+    right:15px;
+
+}
+
+.bottom-left{
+
+    bottom:15px;
+
+    left:15px;
+
+}
+
+.bottom-right{
+
+    bottom:15px;
+
+    right:15px;
+
+}
+
+/* ==========================================
+        SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#f1f1f1;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#8B0000;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#a00000;
+
+}/* ==========================================
+        PRINT STYLES
+========================================== */
+
+@media print{
+
+    body{
+
+        background:#ffffff !important;
+
+    }
+
+    .header,
+    .hero,
+    .templates,
+    .editor .form-panel,
+    .design-studio,
+    .extras,
+    .actions,
+    .share-section,
+    .preview-tools,
+    .footer{
+
+        display:none !important;
+
+    }
+
+    .preview-panel{
+
+        width:100%;
+
+        margin:0;
+
+        padding:0;
+
+        display:flex;
+
+        justify-content:center;
+
+    }
+
+    .invitation-card{
+
+        width:100%;
+
+        max-width:850px;
+
+        box-shadow:none;
+
+        border:8px solid #b8860b;
+
+        transform:none !important;
+
+        page-break-inside:avoid;
+
+    }
+
+}
+
+/* ==========================================
+        DOWNLOAD OPTIMIZATION
+========================================== */
+
+.invitation-card *{
+
+    -webkit-font-smoothing:antialiased;
+
+    text-rendering:optimizeLegibility;
+
+}
+
+/* ==========================================
+        IMAGE SETTINGS
+========================================== */
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+.couple-photos img{
+
+    background:#ffffff;
+
+}
+
+/* ==========================================
+        BUTTON ACTIVE EFFECT
+========================================== */
+
+button:active{
+
+    transform:scale(.96);
+
+}
+
+/* ==========================================
+        INPUT PLACEHOLDERS
+========================================== */
+
+input::placeholder,
+textarea::placeholder{
+
+    color:#999;
+
+}
+
+/* ==========================================
+        SELECTION COLOR
+========================================== */
+
+::selection{
+
+    background:#8B0000;
+
+    color:#ffffff;
+
+}
+
+/* ==========================================
+        FOCUS ACCESSIBILITY
+========================================== */
+
+button:focus,
+input:focus,
+textarea:focus,
+select:focus{
+
+    outline:2px solid rgba(139,0,0,.35);
+
+    outline-offset:2px;
+
+}
+
+/* ==========================================
+        DISABLED BUTTONS
+========================================== */
+
+button:disabled{
+
+    opacity:.6;
+
+    cursor:not-allowed;
+
+}
+
+/* ==========================================
+        CONFETTI CANVAS
+========================================== */
+
+canvas{
+
+    max-width:100%;
+
+}
+
+/* ==========================================
+        SMOOTH PAGE TRANSITIONS
+========================================== */
+
+body{
+
+    transition:
+
+        background .3s ease,
+
+        color .3s ease;
+
+}
+
+/* ==========================================
+        ELEGANT SHADOWS
+========================================== */
+
+.form-panel,
+.design-studio,
+.extras,
+.preview-tools,
+.share-section{
+
+    box-shadow:
+
+        0 12px 35px rgba(0,0,0,.08);
+
+}
+
+/* ==========================================
+        SECTION SPACING
+========================================== */
+
+h2{
+
+    letter-spacing:.5px;
+
+}
+
+h3{
+
+    letter-spacing:.3px;
+
+}
+
+/* ==========================================
+        FINAL POLISH
+========================================== */
+
+.invitation-card{
+
+    overflow:hidden;
+
+}
+
+.invitation-card:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+
+        0 30px 60px rgba(0,0,0,.18);
+
+}
+
+/* ==========================================
+        END OF FILE
+========================================== */
